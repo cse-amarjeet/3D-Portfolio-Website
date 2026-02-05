@@ -1,0 +1,138 @@
+{
+  "personal": {
+    "name": "Amarjeet Kumar",
+    "title": "Senior GenAI & MLOps Engineer",
+    "avatar": "AK",
+    "bio": [
+      "Innovative GenAI & MLOps Engineer with 4+ years of experience in AI/ML, cloud infrastructure, and automation. Specialized in building scalable AI solutions, LLM applications, and end-to-end ML pipelines. Passionate about leveraging cutting-edge technologies to solve complex problems."
+    ],
+    "stats": [
+      { "number": "45+", "label": "Projects" },
+      { "number": "4+", "label": "Years Exp" },
+      { "number": "25+", "label": "Clients" }
+    ]
+  },
+
+  "experience": [
+    {
+      "title": "Senior GenAI & MLOps Engineer",
+      "company": "Google",
+      "period": "2024 - Present",
+      "description": "Leading AI/ML initiatives, building LLM-based applications, and implementing MLOps pipelines. Architected scalable GenAI solutions using Vertex AI and optimized cloud infrastructure for enterprise clients."
+    },
+    {
+      "title": "MLOps Engineer",
+      "company": "Microsoft",
+      "period": "2022 - 2024",
+      "description": "Developed and deployed ML models on Azure ML, automated CI/CD pipelines, and built cloud-native GenAI applications. Improved model deployment efficiency by 40% using containerization and orchestration."
+    },
+    {
+      "title": "GenAI Engineer",
+      "company": "Meta",
+      "period": "2021 - 2022",
+      "description": "Delivered end-to-end GenAI solutions including LLM fine-tuning, RAG systems, and AI-powered chatbots. Built scalable ML pipelines for production deployment."
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "LLM CHATBOT",
+      "description": "Intelligent conversational AI",
+      "emoji": "💬",
+      "tags": ["LangChain", "OpenAI", "Python"],
+      "gradient": "linear-gradient(135deg, #667eea, #764ba2)"
+    },
+    {
+      "name": "ML PIPELINE",
+      "description": "Automated model deployment",
+      "emoji": "🚀",
+      "tags": ["Kubernetes", "Docker", "MLflow"],
+      "gradient": "linear-gradient(135deg, #f093fb, #f5576c)"
+    },
+    {
+      "name": "VISION AI",
+      "description": "Computer vision platform",
+      "emoji": "👁️",
+      "tags": ["TensorFlow", "OpenCV", "FastAPI"],
+      "gradient": "linear-gradient(135deg, #4facfe, #00f2fe)"
+    },
+    {
+      "name": "DATA ANALYTICS",
+      "description": "Real-time insights dashboard",
+      "emoji": "📊",
+      "tags": ["Power BI", "Python", "AWS"],
+      "gradient": "linear-gradient(135deg, #43e97b, #38f9d7)"
+    }
+  ],
+
+  "skills": [
+    {
+      "category": "AI & ML",
+      "items": [
+        { "name": "Python", "level": 95 },
+        { "name": "TensorFlow / PyTorch", "level": 90 },
+        { "name": "LangChain / LLMs", "level": 88 },
+        { "name": "Machine Learning", "level": 92 }
+      ]
+    },
+    {
+      "category": "DevOps & Cloud",
+      "items": [
+        { "name": "Docker / Kubernetes", "level": 85 },
+        { "name": "AWS / Azure", "level": 82 },
+        { "name": "CI/CD Pipelines", "level": 88 }
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "Master of Science (M.S.)",
+      "institution": "Stanford University",
+      "period": "2019 - 2021",
+      "description": "Computer Science - Specialization in Artificial Intelligence & Machine Learning",
+      "icon": "🎓"
+    },
+    {
+      "degree": "Bachelor of Technology (B.Tech)",
+      "institution": "Indian Institute of Technology (IIT) Delhi",
+      "period": "2015 - 2019",
+      "description": "Computer Science & Engineering - GPA: 9.2/10.0",
+      "icon": "📚"
+    }
+  ],
+
+  "certifications": [
+    "AWS Certified Solutions Architect",
+    "Azure AI Engineer",
+    "Kubernetes Administrator",
+    "TensorFlow Developer"
+  ],
+
+  "contact": {
+    "greeting": "Let's Build Something Innovative",
+    "message": "I'm always excited to collaborate on AI/ML projects and innovative solutions.",
+    "links": [
+      {
+        "icon": "✉️",
+        "text": "xyz@gmail.com",
+        "url": "mailto:xyz@gmail.com"
+      },
+      {
+        "icon": "💻",
+        "text": "github.com/amarjeet",
+        "url": "https://github.com/amarjeet"
+      },
+      {
+        "icon": "🔗",
+        "text": "linkedin.com/in/amarjeet-kumar",
+        "url": "https://linkedin.com/in/amarjeet-kumar"
+      },
+      {
+        "icon": "📱",
+        "text": "+91-XXXXXXXXXX",
+        "url": "tel:+91XXXXXXXXXX"
+      }
+    ]
+  }
+}
